@@ -4,7 +4,7 @@ def update_perfume_prices():
     print("Veritabanına bağlanılıyor...", flush=True)
     conn_str = (
         r'Driver={ODBC Driver 17 for SQL Server};'
-        r'Server=DESKTOP-H4P4VAC\SQLEXPRESS;'
+        r'Server=localhost\SQLEXPRESS;'
         r'Database=PerfumeDb;'
         r'Trusted_Connection=yes;'
     )
